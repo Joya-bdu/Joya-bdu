@@ -133,7 +133,7 @@ RFID-based smart trolley with automated identification and monitoring.
 </a>
 
 <!-- Replace YOUR_LINKEDIN with your actual LinkedIn username -->
-<a href="https://www.linkedin.com/in/joya-rani-saha/">
+<a href="https://www.linkedin.com/in/joya-rani-saha-8668b4298/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
